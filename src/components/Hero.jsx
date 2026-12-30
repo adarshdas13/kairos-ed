@@ -38,10 +38,9 @@ export default function Hero() {
             className="max-w-lg text-neutral-600 sm:mx-auto lg:mx-0"
             variants={variants.fadeInUp}
           >
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quam
-            dolorum soluta molestias necessitatibus odit, rerum asperiores
-            quisquam, amet labore consequuntur, explicabo nihil veritatis. Velit
-            eligendi reiciendis distinctio unde?
+            Build in-demand skills with expert-led courses, hands-on projects,
+            and flexible lessons designed to fit your schedule—whether you are
+            starting a new career or leveling up your craft.
           </motion.p>
           {/* Btns */}
           <motion.div className="grid mt-7 gap-4 sm:flex sm:justify-center lg:justify-start" variants={variants.fadeInUp}>

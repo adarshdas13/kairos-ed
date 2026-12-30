@@ -61,25 +61,25 @@ export const categoriesItems = [
     id: 1,
     icon: RiPenNibFill,
     title: "Art & Design",
-    desc: "sit remlo ipsum dolor amet consectetur adipisicing elit. Amet,neque? Ut, nostrum quas.",
+    desc: "Master illustration, typography, and visual storytelling through guided studio exercises.",
   },
   {
     id: 2,
     icon: RiLayoutLine,
     title: "UI/UX Design",
-    desc: "nostrum quas remlo sumip dolor sit amet consectetur adipisicing elit. Amet,neque? Ut.",
+    desc: "Learn user research, wireframing, and design systems to craft intuitive digital products.",
   },
   {
     id: 3,
     icon: RiMegaphoneFill,
     title: "Digital Marketing",
-    desc: "amet remlo ipsum dolor sit consectetur adipisicing elit. Amet,neque? Ut, nostrum quas.",
+    desc: "Grow audiences and measure impact with modern SEO, content strategy, and paid campaigns.",
   },
   {
     id: 4,
     icon: RiCodeLine,
     title: "Development",
-    desc: "neque? ipsum dolor remlo sit amet consectetur adipisicing elit. Amet, Ut, nostrum quas.",
+    desc: "Build full-stack web apps, APIs, and AI-powered tools with clean, production-ready code.",
   },
 ];
 
@@ -231,21 +231,21 @@ export const benefits = [
 export const testimonials = [
   {
     id: 1,
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet, error culpa eos a expedita perspiciatis distinctio! Consectetur, inventore!",
+    text: "The UI/UX track broke down complex design systems into clear, bite-sized lessons. I built a full portfolio case study in three weeks and landed my first product design role.",
     author: "Lisa Vos",
     role: "Student",
     image: "/images/avatar-1.png",
   },
   {
     id: 2,
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet, error culpa eos a expedita perspiciatis distinctio! Consectetur, inventore!",
+    text: "I had tried several coding tutorials before, but Kairos actually made React and backend architecture click. The hands-on projects gave me the confidence to ship my own app.",
     author: "Bram Vermeulen",
     role: "Student",
     image: "/images/avatar-2.png",
   },
   {
     id: 3,
-    text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet, error culpa eos a expedita perspiciatis distinctio! Consectetur, inventore!",
+    text: "Learning at my own pace after work made all the difference. The digital marketing templates and real campaign breakdowns helped me double our studio's organic reach.",
     author: "Fleur Jansen",
     role: "Student",
     image: "/images/avatar-3.png",

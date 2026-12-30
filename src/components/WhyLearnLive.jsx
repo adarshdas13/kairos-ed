@@ -41,10 +41,9 @@ export default function WhyLearnLive() {
         <motion.div variants={variants.fadeInUp}>
           <h2 className="section-title mb-2">Why Learn With Kairos ?</h2>
           <p className="text">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae
-            molestiae totam quaerat laboriosam labore dolore minima,
-            perspiciatis sit iste consequatur exercitationem harum sunt soluta.
-            Nulla aut sit alias?
+            Kairos brings together practical instruction, real-world projects,
+            and a supportive learning community so you can turn curiosity into
+            lasting mastery at your own pace.
           </p>
 
           {/* List */}

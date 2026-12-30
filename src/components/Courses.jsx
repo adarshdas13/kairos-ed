@@ -24,9 +24,9 @@ export default function Courses() {
         <motion.div className="text-center space-y-2.5" variants={variants.fadeInUp}>
           <h2 className="section-title">Explore Courses</h2>
           <p className="mx-auto text max-w-2xl">
-            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eaque
-            labore earum officiis harum, temporibus placeat sequi voluptatem
-            ullam, nobis dicta eius modi?
+            Browse curated courses across design, marketing, and software
+            development—taught by practitioners who focus on practical skills
+            you can apply right away.
           </p>
         </motion.div>
 

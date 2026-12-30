@@ -17,9 +17,8 @@ export default function Testimonials() {
         <motion.div className="space-y-1.5" variants={variants.fadeIn}>
           <h2 className="section-title">What Learners Are Saying!</h2>
           <p className="">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde quia
-            dolorum modi, nam consequuntur provident, molestias assumenda velit
-            iste quod impedit. Cumque.
+            Hear from students and working professionals who used Kairos to
+            master new tools, ship real projects, and advance their careers.
           </p>
         </motion.div>
 
