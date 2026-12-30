@@ -6,6 +6,9 @@ The project explores how thoughtful UI design, responsive layouts, and subtle an
 
 ## Preview
 
+<img width="1469" height="871" alt="Screenshot 2026-12-30 at 11 50 06 AM" src="https://github.com/user-attachments/assets/1e822a4f-787e-4ada-b61b-595cd048109b" />
+
+
 A visually engaging landing page featuring:
 
 - A hero section introducing the learning platform
